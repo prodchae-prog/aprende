@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6F1E8"/>
+      <stop offset="1" stop-color="#D8CDEB"/>
+    </linearGradient>
+    <linearGradient id="pg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EDE6F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <!-- órbita: aprender es dar vueltas a lo aprendido -->
+  <ellipse cx="256" cy="236" rx="176" ry="62" fill="none" stroke="#8A7FA0" stroke-width="9" stroke-opacity=".45" transform="rotate(-18 256 236)"/>
+  <!-- libro abierto -->
+  <path d="M256 186 C214 160 158 156 110 168 L110 362 C158 350 214 354 256 380 Z" fill="url(#pg)" stroke="#2A2440" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M256 186 C298 160 354 156 402 168 L402 362 C354 350 298 354 256 380 Z" fill="url(#pg)" stroke="#2A2440" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M146 214 C180 208 212 212 234 224 M146 256 C180 250 212 254 234 266 M278 224 C300 212 332 208 366 214 M278 266 C300 254 332 250 366 256" stroke="#B7A9D6" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <!-- chispa: la idea que se queda -->
+  <path d="M256 70 L270 112 L312 126 L270 140 L256 182 L242 140 L200 126 L242 112 Z" fill="#8A7FA0"/>
+  <circle cx="392" cy="120" r="12" fill="#8A7FA0" fill-opacity=".7"/>
+</svg>
